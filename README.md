@@ -9,7 +9,7 @@ Site de présentation touristique du Sénégal : découverte de lieux (Dakar, La
 - Bootstrap 5
 
 ## 3. Membre
-Cheikh Ahmadou Bamba Mbacké Seck 
+Cheikh Ahmadou Bamba Mbacké Seck
 
 ## 4. Enseignant
 Dr Abdourahmane BALDÉ
